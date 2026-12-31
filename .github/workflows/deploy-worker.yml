@@ -93,7 +93,10 @@ jobs:
              s#退出登錄#登出#g; 
              s#管理端#管理員#g;
              s#認證碼#密碼#g; 
-             s#登錄#登入#g' {} +
+             s#登錄#登入#g;
+             s#前端#Frontend#g;
+             s#客户端#Client Side#g;
+             s#全局設置#一般設定#g' {} +
       
           # 3. 移除特定 CSS font-family 樣式
           find frontend-dist/css -type f -exec sed -i 's#font-family:Courier New,Monaco,monospace;##g' {} +
