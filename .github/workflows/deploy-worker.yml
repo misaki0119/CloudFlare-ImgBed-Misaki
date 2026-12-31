@@ -95,7 +95,7 @@ jobs:
              s#認證碼#密碼#g; 
              s#登錄#登入#g;
              s#前端#Frontend#g;
-             s#客户端#Client Side#g;
+             s#客户端#用戶界面#g;
              s#全局設置#一般設定#g' {} +
       
           # 3. 移除特定 CSS font-family 樣式
